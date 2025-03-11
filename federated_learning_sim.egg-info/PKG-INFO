@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: federated-learning-sim
+Version: 0.1.0
+Summary: Federated averaging on synthetic classification data
+Author: Contributors
+License: MIT
+Keywords: federated,ml
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-cov>=4.1; extra == "dev"
+Dynamic: license-file
+
+# Federated Learning Simulator
+
+Clients train local linear models; the server FedAvgs weights on synthetic Gaussian blobs.
