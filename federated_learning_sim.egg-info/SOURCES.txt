@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+federated_learning_sim.egg-info/PKG-INFO
+federated_learning_sim.egg-info/SOURCES.txt
+federated_learning_sim.egg-info/dependency_links.txt
+federated_learning_sim.egg-info/requires.txt
+federated_learning_sim.egg-info/top_level.txt
+federatedsim/__init__.py
+federatedsim/core.py
+tests/test_federatedsim.py
